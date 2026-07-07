@@ -208,7 +208,7 @@ Più dettagli: [Tipizzare gli emits dei componenti](/guide/typescript/compositio
 </div>
 <div class="options-api">
 
-```js
+```ts
 export default {
   emits: {
     submit(payload: { email: string, password: string }) {
