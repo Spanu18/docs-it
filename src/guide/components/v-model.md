@@ -561,7 +561,7 @@ export default {
 Per i binding `v-model` con sia un argomento che dei modificatori, il nome della prop generata sarà `arg + "Modifiers"`. Ad esempio:
 
 ```vue-html
-<MyComponent v-model:title.capitalize="myText">
+<MyComponent v-model:title.capitalize="myText" />
 ```
 
 Le dichiarazioni corrispondenti dovrebbero essere:
